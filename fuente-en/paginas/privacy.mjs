@@ -10,8 +10,8 @@ export const CABEZA = {
 export const PARES = [
   [`<h1>Política de Tratamiento de Datos Personales</h1>`,
    `<h1>Personal Data Processing Policy</h1>`],
-  [`<p class="updated">Vigente desde el 27 de noviembre de 2026</p>`,
-   `<p class="updated">Effective as of November 27, 2026</p>\n\n  <p>This English version is a courtesy translation. If it differs from the Spanish version, the Spanish version prevails.</p>`],
+  [`<p class="updated">Vigente desde el 3 de diciembre de 2026</p>`,
+   `<p class="updated">Effective as of December 3, 2026</p>\n\n  <p>This English version is a courtesy translation. If it differs from the Spanish version, the Spanish version prevails.</p>`],
   [`<p>Esta política explica cómo tratamos los datos personales en Acuarius (<a href="https://app.acuarius.app">app.acuarius.app</a> y <a href="https://acuarius.app">acuarius.app</a>), conforme a la Ley 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015) y demás normas colombianas de protección de datos, y a las leyes de los demás países donde prestamos el servicio.</p>`,
    `<p>This policy explains how we process personal data at Acuarius (<a href="https://app.acuarius.app">app.acuarius.app</a> and <a href="https://acuarius.app">acuarius.app</a>), in accordance with Ley 1581 de 2012, Decreto 1377 de 2013 (compiled into Decreto 1074 de 2015) and other Colombian data protection regulations, and with the laws of the other countries where we provide the service.</p>`],
 
@@ -37,8 +37,8 @@ export const PARES = [
 
   // 3
   [`<h2>3. Qué datos tratamos</h2>`, `<h2>3. What data we process</h2>`],
-  [`<li><strong>Cuenta:</strong> nombre, correo, empresa y, si lo das, teléfono. Las contraseñas las gestiona nuestro proveedor de autenticación; nosotros nunca las vemos.</li>`,
-   `<li><strong>Account:</strong> name, email, company and, if you provide it, phone number. Passwords are managed by our authentication provider; we never see them.</li>`],
+  [`<li><strong>Cuenta:</strong> nombre, correo, empresa y, si lo das, teléfono. Las contraseñas y los códigos de acceso que te enviamos por correo los gestiona nuestro proveedor de autenticación; nosotros nunca vemos tu contraseña.</li>`,
+   `<li><strong>Account:</strong> name, email, company and, if you provide it, phone number. Passwords and the sign-in codes we email you are managed by our authentication provider; we never see your password.</li>`],
   [`<li><strong>Pagos:</strong> los procesa Stripe (y Hotmart, en las suscripciones contratadas antes por esa vía). Recibimos el correo del comprador, el producto y el estado del pago; nunca los datos de tu tarjeta.</li>`,
    `<li><strong>Payments:</strong> processed by Stripe (and Hotmart, for subscriptions previously purchased through that channel). We receive the buyer's email, the product and the payment status; never your card details.</li>`],
   [`<li><strong>Lo que cargas y produces:</strong> contactos, conversaciones de la bandeja de entrada, tareas, notas, campañas, plantillas, propuestas y archivos.</li>`,
@@ -128,8 +128,8 @@ export const PARES = [
   [`<li>Los datos de tu cuenta, mientras la cuenta exista.</li>`, `<li>Your account data, for as long as the account exists.</li>`],
   [`<li>Lo que borras dentro de la aplicación, como contactos, pasa a una papelera por 30 días y luego se elimina.</li>`,
    `<li>What you delete inside the application, such as contacts, goes to a trash bin for 30 days and is then deleted.</li>`],
-  [`<li>Si eliminas tu cuenta, borramos sus datos y los de sus contactos; las copias de seguridad se sobrescriben en unos 7 días.</li>`,
-   `<li>If you delete your account, we delete its data and the data of its contacts; backups are overwritten in about 7 days.</li>`],
+  [`<li>Puedes eliminar tu cuenta tú mismo, en la web desde Configuración → Seguridad → Eliminar mi cuenta y en la app desde tu perfil. Al hacerlo cancelamos tu suscripción y borramos los datos de la cuenta y los de sus contactos; las copias de seguridad se sobrescriben en unos 7 días. Si eres parte del equipo de otra cuenta, se borra tu usuario y los contactos que tenías a cargo pasan al dueño de esa cuenta, porque son de la empresa.</li>`,
+   `<li>You can delete your account yourself, on the web from Settings → Security → Delete my account and in the app from your profile. When you do, we cancel your subscription and delete the account's data and the data of its contacts; backups are overwritten in about 7 days. If you are part of another account's team, your user is deleted and the contacts you were in charge of pass to the owner of that account, because they belong to the company.</li>`],
   [`<li>El registro de lo que hacen las llaves de la API y de los avisos enviados a tus sistemas, 30 días.</li>`,
    `<li>The log of what API keys do and of the notifications sent to your systems, 30 days.</li>`],
   [`<li>Los registros de facturación y pagos, el tiempo que exijan las normas comerciales y tributarias.</li>`,
@@ -141,8 +141,8 @@ export const PARES = [
   [`<li>Conocer, actualizar y rectificar tus datos</li>`, `<li>Know, update and correct your data</li>`],
   [`<li>Pedir prueba de la autorización que nos diste</li>`, `<li>Request proof of the authorization you gave us</li>`],
   [`<li>Ser informado sobre el uso que les damos</li>`, `<li>Be informed about how we use it</li>`],
-  [`<li>Revocar la autorización y pedir la supresión de tus datos, cuando no exista un deber legal o contractual de conservarlos</li>`,
-   `<li>Revoke the authorization and request the deletion of your data, when there is no legal or contractual duty to keep it</li>`],
+  [`<li>Revocar la autorización y pedir la supresión de tus datos, cuando no exista un deber legal o contractual de conservarlos. También puedes hacerlo tú mismo: retirar el permiso para la IA y eliminar tu cuenta desde la aplicación, como se explica en las secciones 5 y 10</li>`,
+   `<li>Revoke the authorization and request the deletion of your data, when there is no legal or contractual duty to keep it. You can also do it yourself: withdraw your AI permission and delete your account from the application, as explained in sections 5 and 10</li>`],
   [`<li>Acceder gratis a tus datos</li>`, `<li>Access your data free of charge</li>`],
   [`<li>Presentar quejas ante la Superintendencia de Industria y Comercio, después de haber hecho tu solicitud ante nosotros</li>`,
    `<li>File complaints with the Superintendencia de Industria y Comercio, after having first submitted your request to us</li>`],
@@ -169,6 +169,12 @@ export const PARES = [
   // Pie propio de la página
   [`<p class="footer">© 2026 Acuarius · Bogotá, Colombia</p>`,
    `<p class="footer">© 2026 Acuarius · Bogotá, Colombia</p>`],
+  [`<li><strong>Tu permiso para la inteligencia artificial:</strong> si lo das, la fecha en que lo diste; si lo retiras, dejamos de tenerlo.</li>`,
+   `<li><strong>Your permission for artificial intelligence:</strong> if you give it, the date you gave it; if you withdraw it, we no longer keep it.</li>`],
+  [`<p><strong>Inteligencia artificial y tu permiso.</strong> Antes de enviar tus datos a un proveedor de inteligencia artificial por primera vez, Acuarius te pide permiso, en la web y en las apps. Cada persona del equipo da el suyo. Cuando usas una función con IA (un agente, el asistente, una sugerencia de respuesta, un resumen o un texto generado), enviamos a Anthropic lo que esa función necesita: lo que escribes y, según el caso, los datos del contacto, la conversación o la campaña sobre la que preguntas. Si enciendes un agente que responde en tu bandeja de entrada, los mensajes que te escriben tus contactos se envían a Anthropic para contestarlos mientras el agente esté encendido. Algunas funciones usan además los otros proveedores de inteligencia artificial de la lista anterior, por ejemplo para generar imágenes. Anthropic procesa esos datos para darte la respuesta y, según sus condiciones para empresas, no los usa para entrenar sus modelos; nosotros tampoco los usamos para entrenar modelos. Si eliges «Ahora no», las funciones con IA quedan en pausa y el resto de Acuarius sigue funcionando. Puedes retirar tu permiso cuando quieras en Configuración → Seguridad → Uso de IA o, en la app, desde tu perfil, en «Uso de IA»; desde ese momento no enviamos nada nuevo en tu nombre.</p>`,
+   `<p><strong>Artificial intelligence and your permission.</strong> Before sending your data to an artificial intelligence provider for the first time, Acuarius asks for your permission, on the web and in the apps. Each team member gives their own. When you use a feature with AI (an agent, the assistant, a reply suggestion, a summary or a generated text), we send Anthropic what that feature needs: what you write and, depending on the case, the data of the contact, conversation or campaign you are asking about. If you turn on an agent that replies in your inbox, the messages your contacts send you are sent to Anthropic to answer them while the agent is on. Some features also use the other artificial intelligence providers in the list above, for example to generate images. Anthropic processes that data to give you the answer and, under its business terms, does not use it to train its models; we do not use it to train models either. If you choose «Not now», AI features are paused and the rest of Acuarius keeps working. You can withdraw your permission at any time in Settings → Security → AI use or, in the app, from your profile, under «AI use»; from that moment we send nothing new on your behalf.</p>`],
+  [`<p><strong>Apps para teléfono.</strong> Las apps de Acuarius para iPhone y Android no cargan Google Tag Manager, Google Analytics, el píxel de Meta ni ninguna otra herramienta de publicidad o rastreo. No te seguimos entre apps ni sitios de otras empresas, y no compartimos con terceros lo que haces en la app para mostrarte publicidad.</p>`,
+   `<p><strong>Phone apps.</strong> The Acuarius apps for iPhone and Android do not load Google Tag Manager, Google Analytics, the Meta pixel or any other advertising or tracking tool. We do not track you across other companies' apps or websites, and we do not share what you do in the app with third parties to show you advertising.</p>`],
 ];
 
 // Normas y autoridad colombianas: se citan por su nombre oficial, sin traducir.
