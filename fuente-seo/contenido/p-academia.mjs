@@ -98,6 +98,13 @@ const VIDEOS = [
   "id": "YGTOLEr-D10"
  },
  {
+  "cat": "crm",
+  "t": "Proyectos: lo que pasa después de ganar",
+  "d": "Al ganar, la venta se vuelve proyecto: tablero por etapas, tareas que se crean solas, abonos y saldo, un enlace para que tu cliente siga el avance y apruebe, y el informe de dónde se atascan.",
+  "dur": "1:47",
+  "id": "rDOOpBDTE5w"
+ },
+ {
   "cat": "marketing",
   "t": "Tu primera campaña de correo: diseña el correo y envíalo a tu base",
   "d": "Diseña el correo con el constructor (bases, textos, variables, bloques y vista en celular) y envíalo en una campaña: asunto, plantilla, audiencia, prueba y revisión antes de enviar o programar.",
